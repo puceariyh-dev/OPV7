@@ -1,0 +1,33 @@
+Chess AI Coach – Installation (Windows) – Phase 1 + 2
+
+1. Install Python 3.11+ from https://www.python.org/downloads/
+   Tick "Add Python to PATH".
+
+2. Open Command Prompt / PowerShell:
+
+   cd path\to\ChessAICoach
+   python -m pip install -r requirements.txt
+   python main.py
+
+3. First-run checklist:
+   - Select Board Region → drag around the chessboard → Enter
+   - Click Recognize Now (or Start for continuous monitoring)
+   - Check the FEN and low-confidence list on the right
+   - Correct any wrong squares with the Manual Correction box
+   - Use Flip Orientation if the board appears upside-down
+
+Optional accuracy boost:
+   Place PNG images of your pieces under:
+   assets/piece_templates/white_knight/
+   assets/piece_templates/black_pawn/
+   … (one folder per piece name)
+
+Logs: logs/coach_YYYYMMDD.log
+
+--- Stockfish (Phase 4) ---
+1. Download Windows binary: https://stockfishchess.org/download/
+2. Put stockfish.exe inside the ChessAICoach folder (or on PATH).
+3. Launch the app and click Analyze Now.
+4. Optional: edit user_config.json → engine.path to a full path.
+
+Defaults: Threads=1, Hash=32MB, Beginner depth≈8 – suitable for dual-core / 4GB RAM.

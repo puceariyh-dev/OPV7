@@ -1,0 +1,438 @@
+2026-12-07 04:49:08,967 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 04:49:08,967 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 04:49:12,612 [INFO] chess_coach.ui: Opening region selector…
+2026-12-07 04:49:20,488 [INFO] chess_coach.selector: Region selected: (48, 179, 642, 640)
+2026-12-07 04:49:20,529 [INFO] chess_coach.capture: Capture region set to (48, 179, 642, 640)
+2026-12-07 04:49:20,564 [INFO] chess_coach.ui: Region set: 48,179 642×640
+2026-12-07 04:49:20,574 [INFO] chess_coach.ui: Next: Click New Game OR Recognize, then Sync
+2026-12-07 04:49:20,596 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 04:49:20,840 [INFO] chess_coach.ui: Preview capture OK 642x640 mean=138.3
+2026-12-07 04:49:20,890 [INFO] chess_coach.ui: Next: Click New Game (start position)
+2026-12-07 04:49:25,013 [INFO] chess_coach.ui: Opening region selector…
+2026-12-07 04:49:28,440 [INFO] chess_coach.selector: Region selected: (46, 179, 643, 641)
+2026-12-07 04:49:28,465 [INFO] chess_coach.capture: Capture region set to (46, 179, 643, 641)
+2026-12-07 04:49:28,497 [INFO] chess_coach.ui: Region set: 46,179 643×641
+2026-12-07 04:49:28,505 [INFO] chess_coach.ui: Next: Click New Game OR Recognize, then Sync
+2026-12-07 04:49:28,760 [INFO] chess_coach.ui: Preview capture OK 643x641 mean=165.5
+2026-12-07 04:49:28,773 [INFO] chess_coach.ui: Next: Click New Game (start position)
+2026-12-07 04:49:33,351 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:49:33,374 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:49:33,630 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:49:34,203 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 04:49:34,264 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.06s  mode=BEGINNER
+2026-12-07 04:49:34,268 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:49:36,910 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:49:36,930 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:49:36,935 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:49:40,822 [INFO] chess_coach.overlay: Overlay shown at (46, 179, 643, 641)
+2026-12-07 04:49:40,823 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:49:51,016 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 04:49:51,017 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 04:49:51,018 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 04:49:51,091 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 04:49:51,111 [INFO] chess_coach.ui: Next: Fix pieces OR click New Game (start position)
+2026-12-07 04:49:51,112 [INFO] chess_coach.ui: Recognized – valid=False  low_conf=0  FEN=8/1pp1ppp1/8/3p4/4P3/6P1/1PpP1P2/RpBpKpN1
+2026-12-07 04:49:58,136 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:49:58,158 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:49:58,164 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:50:04,572 [INFO] chess_coach.overlay: Overlay shown at (46, 179, 643, 641)
+2026-12-07 04:50:04,573 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:50:20,994 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:50:21,027 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.03s  mode=BEGINNER
+2026-12-07 04:50:21,036 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:50:23,947 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 04:50:30,206 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:50:30,207 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:50:30,457 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:50:30,474 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 04:50:30,480 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:50:31,052 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:50:31,064 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 04:50:31,071 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:50:31,758 [INFO] chess_coach.overlay: Overlay shown at (46, 179, 643, 641)
+2026-12-07 04:50:31,759 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:51:28,480 [INFO] chess_coach.ui: Shutting down…
+2026-12-07 04:51:28,622 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 04:51:28,686 [INFO] chess_coach.engine: Stockfish stopped
+2026-12-07 04:51:28,689 [INFO] chess_coach.overlay: Overlay destroyed
+2026-12-07 04:51:28,691 [INFO] chess_coach.capture: ScreenCapture released
+2026-12-07 04:54:35,309 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 04:54:35,313 [INFO] chess_coach.ui: Loaded saved region: 46,179 643×641
+2026-12-07 04:54:35,362 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 04:54:41,970 [INFO] chess_coach.ui: Opening region selector…
+2026-12-07 04:54:47,487 [INFO] chess_coach.selector: Region selected: (47, 179, 642, 639)
+2026-12-07 04:54:47,517 [INFO] chess_coach.capture: Capture region set to (47, 179, 642, 639)
+2026-12-07 04:54:47,572 [INFO] chess_coach.ui: Region set: 47,179 642×639
+2026-12-07 04:54:47,578 [INFO] chess_coach.ui: Next: Click New Game OR Recognize, then Sync
+2026-12-07 04:54:47,579 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 04:54:47,803 [INFO] chess_coach.ui: Preview capture OK 642x639 mean=165.8
+2026-12-07 04:54:47,818 [INFO] chess_coach.ui: Next: Click New Game (start position)
+2026-12-07 04:54:49,788 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:54:49,810 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:54:50,065 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:54:50,561 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 04:54:50,625 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.06s  mode=BEGINNER
+2026-12-07 04:54:50,629 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:54:51,515 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:54:51,534 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:54:51,538 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:54:54,337 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 04:54:54,338 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:55:05,101 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 04:55:05,102 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 04:55:05,103 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 04:55:05,174 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 04:55:05,196 [INFO] chess_coach.ui: Live: no move (unresolved_lost=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 48, 51, 55, 56, 57, 58, 59, 60, 61, 62, 63]_gained=[28, 35]_flipped=[])
+2026-12-07 04:55:17,661 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:55:17,686 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:55:17,693 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:55:44,160 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:55:44,184 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:55:44,189 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:55:46,825 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 04:55:49,648 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 04:55:52,449 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:55:52,466 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 04:55:52,472 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:55:52,964 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 04:55:52,965 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:55:55,739 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:55:55,741 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:55:55,994 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:55:56,008 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 04:55:56,014 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:56:00,309 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 04:56:00,310 [INFO] chess_coach.ui: Monitoring stopped.
+2026-12-07 04:56:01,602 [INFO] chess_coach.ui: Monitoring stopped.
+2026-12-07 04:56:02,474 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 04:56:02,475 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 04:56:02,475 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 04:56:02,546 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 04:56:02,567 [INFO] chess_coach.ui: Live: no move (unresolved_lost=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 48, 51, 55, 56, 57, 58, 59, 60, 61, 62, 63]_gained=[28, 35]_flipped=[])
+2026-12-07 04:56:16,781 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:56:16,782 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:56:17,043 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:56:17,069 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:56:17,075 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:56:17,699 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:56:17,723 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:56:17,728 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:56:18,918 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 04:56:18,920 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:56:20,911 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 04:56:20,921 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 04:56:26,748 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 04:59:52,903 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 04:59:52,908 [INFO] chess_coach.ui: Loaded saved region: 47,179 642×639
+2026-12-07 04:59:52,956 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 04:59:57,802 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 04:59:57,824 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 04:59:58,081 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:59:58,515 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 04:59:58,576 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.06s  mode=BEGINNER
+2026-12-07 04:59:58,578 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 04:59:58,581 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 04:59:59,753 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 04:59:59,774 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.02s  mode=BEGINNER
+2026-12-07 04:59:59,779 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:00:01,679 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:00:01,680 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:00:14,987 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:00:15,011 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:00:15,020 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:00:16,562 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:00:16,586 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:00:16,593 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:00:18,355 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 05:00:18,355 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 05:00:18,357 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 05:00:18,438 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:00:18,478 [INFO] chess_coach.ui: Live: no move (unresolved_lost=0_gained=6_flipped=9_match=49)
+2026-12-07 05:00:29,124 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:00:29,139 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:00:29,146 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:00:31,023 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:00:31,026 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:00:48,789 [INFO] chess_coach.ui: Shutting down…
+2026-12-07 05:00:48,871 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 05:00:48,929 [INFO] chess_coach.engine: Stockfish stopped
+2026-12-07 05:00:48,931 [INFO] chess_coach.overlay: Overlay destroyed
+2026-12-07 05:00:48,932 [INFO] chess_coach.capture: ScreenCapture released
+2026-12-07 05:00:59,366 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 05:00:59,370 [INFO] chess_coach.ui: Loaded saved region: 47,179 642×639
+2026-12-07 05:00:59,420 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 05:01:06,761 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:01:06,784 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:01:07,040 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:07,448 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 05:01:07,506 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.06s  mode=BEGINNER
+2026-12-07 05:01:07,508 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 05:01:07,511 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:10,864 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:10,884 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:01:10,888 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:13,261 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:01:13,262 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:01:20,698 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 05:01:20,700 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 05:01:20,701 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 05:01:20,775 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:01:20,807 [INFO] chess_coach.ui: Live: no move (unresolved_lost=0_gained=4_flipped=7_match=53)
+2026-12-07 05:01:24,577 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:24,600 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:01:24,605 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:27,577 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:01:30,667 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:01:30,668 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:01:30,921 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:30,951 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:01:30,958 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:32,082 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:32,099 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:01:32,105 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:33,174 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:01:33,176 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:01:34,610 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:01:38,651 [INFO] chess_coach.capture: Capture region set to (47, 179, 642, 639)
+2026-12-07 05:01:38,652 [INFO] chess_coach.ui: Region applied: 47,179 642×639
+2026-12-07 05:01:38,692 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:01:38,725 [INFO] chess_coach.ui: Live: no move (unresolved_lost=1_gained=5_flipped=7_match=51)
+2026-12-07 05:01:55,468 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:01:55,483 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:01:55,489 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:01:55,984 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:01:55,991 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:02:17,246 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:02:17,275 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:02:17,282 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:02:19,663 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:02:22,043 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:02:22,046 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:02:22,655 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:02:22,684 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:02:22,691 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:02:23,216 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:02:23,217 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:02:23,474 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:02:23,512 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:02:23,529 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:02:24,017 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:02:24,018 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:02:24,270 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:02:24,290 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:02:24,296 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:02:24,359 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:02:24,381 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:02:24,387 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:02:24,715 [INFO] chess_coach.overlay: Overlay shown at (47, 179, 642, 639)
+2026-12-07 05:02:24,717 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:02:25,903 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:02:26,424 [INFO] chess_coach.capture: Capture region set to (47, 179, 642, 639)
+2026-12-07 05:02:26,426 [INFO] chess_coach.ui: Region applied: 47,179 642×639
+2026-12-07 05:02:26,463 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:02:26,497 [INFO] chess_coach.ui: Live: no move (unresolved_lost=3_gained=7_flipped=7_match=47)
+2026-12-07 05:02:36,129 [INFO] chess_coach.capture: Capture region set to (47, 179, 642, 639)
+2026-12-07 05:02:36,130 [INFO] chess_coach.ui: Region applied: 47,179 642×639
+2026-12-07 05:02:36,160 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:02:36,190 [INFO] chess_coach.ui: Live: no move (unresolved_lost=2_gained=6_flipped=6_match=50)
+2026-12-07 05:02:42,880 [INFO] chess_coach.ui: Shutting down…
+2026-12-07 05:02:43,132 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 05:02:43,186 [INFO] chess_coach.engine: Stockfish stopped
+2026-12-07 05:02:43,189 [INFO] chess_coach.overlay: Overlay destroyed
+2026-12-07 05:02:43,189 [INFO] chess_coach.capture: ScreenCapture released
+2026-12-07 05:02:57,449 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 05:02:57,456 [INFO] chess_coach.ui: Loaded saved region: 47,179 642×639
+2026-12-07 05:02:57,504 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 05:03:05,436 [INFO] chess_coach.capture: Capture region set to (47, 179, 642, 639)
+2026-12-07 05:03:05,437 [INFO] chess_coach.ui: Region applied: 47,179 642×639
+2026-12-07 05:03:05,468 [INFO] chess_coach.ui: Running piece recognition…
+2026-12-07 05:03:05,473 [INFO] chess_coach.vision.recognizer: PieceRecognizer ready – templates: {'K': 1, 'Q': 1, 'R': 1, 'B': 1, 'N': 1, 'P': 1, 'k': 1, 'q': 1, 'r': 1, 'b': 1, 'n': 1, 'p': 1}
+2026-12-07 05:03:05,496 [INFO] chess_coach.vision.pipeline: Recognized board – valid=False low_conf=0 fen=8/8/8/8/8/8/8/8
+2026-12-07 05:03:05,498 [INFO] chess_coach.ui: Next: Fix pieces OR click New Game (start position)
+2026-12-07 05:03:05,499 [INFO] chess_coach.ui: Recognized – valid=False  low_conf=0  FEN=8/8/8/8/8/8/8/8
+2026-12-07 05:03:09,611 [INFO] chess_coach.ui: Opening region selector…
+2026-12-07 05:03:15,218 [INFO] chess_coach.selector: Region selected: (47, 182, 641, 637)
+2026-12-07 05:03:15,237 [INFO] chess_coach.capture: Capture region set to (47, 182, 641, 637)
+2026-12-07 05:03:15,299 [INFO] chess_coach.ui: Region set: 47,182 641×637
+2026-12-07 05:03:15,346 [INFO] chess_coach.ui: Next: Click New Game OR Recognize, then Sync
+2026-12-07 05:03:15,353 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 05:03:15,583 [INFO] chess_coach.ui: Preview capture OK 641x637 mean=165.5
+2026-12-07 05:03:15,596 [INFO] chess_coach.ui: Next: Click New Game (start position)
+2026-12-07 05:03:16,998 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:03:17,020 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:03:17,271 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:03:17,677 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 05:03:17,732 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.05s  mode=BEGINNER
+2026-12-07 05:03:17,737 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:03:19,109 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:03:19,126 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:03:19,131 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:03:19,986 [INFO] chess_coach.overlay: Overlay shown at (47, 182, 641, 637)
+2026-12-07 05:03:19,987 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:03:30,943 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 05:03:30,945 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 05:03:30,946 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 05:03:31,020 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:03:31,050 [INFO] chess_coach.ui: Live: no move (unresolved_lost=0_gained=4_flipped=7_match=53)
+2026-12-07 05:03:41,544 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:03:41,545 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:03:41,798 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:03:41,817 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:03:41,824 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:03:42,119 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:03:42,143 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:03:42,150 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:03:42,876 [INFO] chess_coach.overlay: Overlay shown at (47, 182, 641, 637)
+2026-12-07 05:03:42,881 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:03:47,087 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:03:48,352 [INFO] chess_coach.capture: Capture region set to (47, 182, 641, 637)
+2026-12-07 05:03:48,353 [INFO] chess_coach.ui: Region applied: 47,182 641×637
+2026-12-07 05:03:48,382 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:03:48,414 [INFO] chess_coach.ui: Live: no move (unresolved_lost=1_gained=3_flipped=7_match=53)
+2026-12-07 05:03:53,495 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:04:38,492 [INFO] chess_coach.ui: Shutting down…
+2026-12-07 05:04:38,777 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 05:04:38,845 [INFO] chess_coach.engine: Stockfish stopped
+2026-12-07 05:04:38,850 [INFO] chess_coach.overlay: Overlay destroyed
+2026-12-07 05:04:38,852 [INFO] chess_coach.capture: ScreenCapture released
+2026-12-07 05:12:03,792 [INFO] chess_coach.ui: Phase 3 ready. Select board, Recognize, then play moves.
+2026-12-07 05:12:03,797 [INFO] chess_coach.ui: Loaded saved region: 47,182 641×637
+2026-12-07 05:12:03,851 [INFO] chess_coach.ui: Chess AI Coach v1.0.0 started (CustomTkinter=True)
+2026-12-07 05:14:09,742 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:14:09,764 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:14:10,023 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:10,413 [INFO] chess_coach.engine: Stockfish started: Stockfish 19 (.\stockfish.EXE)
+2026-12-07 05:14:10,461 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.05s  mode=BEGINNER
+2026-12-07 05:14:10,463 [INFO] chess_coach.overlay: Overlay window created
+2026-12-07 05:14:10,465 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:14:10,924 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:10,939 [INFO] chess_coach.ui: Best: e4  eval=White +0.23  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:14:10,942 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:14:12,804 [INFO] chess_coach.capture: Capture region set to (47, 182, 641, 637)
+2026-12-07 05:14:12,805 [INFO] chess_coach.ui: Region applied: 47,182 641×637
+2026-12-07 05:14:12,838 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:14:12,866 [INFO] chess_coach.ui: Live: no move (no_match_cur=31_best=33)
+2026-12-07 05:14:18,652 [INFO] chess_coach.ui: Opening region selector…
+2026-12-07 05:14:24,075 [INFO] chess_coach.selector: Region selected: (89, 149, 643, 643)
+2026-12-07 05:14:24,127 [INFO] chess_coach.capture: Capture region set to (89, 149, 643, 643)
+2026-12-07 05:14:24,151 [INFO] chess_coach.ui: Region set: 89,149 643×643
+2026-12-07 05:14:24,152 [INFO] chess_coach.ui: Next: Click New Game OR Recognize, then Sync
+2026-12-07 05:14:24,377 [INFO] chess_coach.ui: Preview capture OK 643x643 mean=164.9
+2026-12-07 05:14:24,387 [INFO] chess_coach.ui: Next: Click New Game (start position)
+2026-12-07 05:14:26,774 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:14:26,775 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:14:27,029 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:27,046 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:14:27,049 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:14:29,054 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:29,072 [INFO] chess_coach.ui: Best: e4  eval=White +0.24  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:14:29,076 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:14:30,534 [INFO] chess_coach.ui: Applied suggested move: e4
+2026-12-07 05:14:30,537 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:14:30,700 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:30,739 [INFO] chess_coach.ui: Best: e5  eval=White +0.32  depth=8  0.04s  mode=BEGINNER
+2026-12-07 05:14:30,744 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Pawn E7 → E5  (e5)
+2026-12-07 05:14:31,900 [INFO] chess_coach.overlay: Overlay shown at (89, 149, 643, 643)
+2026-12-07 05:14:31,902 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:14:40,166 [INFO] chess_coach.capture: CaptureWorker started (interval=400 ms)
+2026-12-07 05:14:40,168 [INFO] chess_coach.ui: Monitoring started.
+2026-12-07 05:14:40,169 [INFO] chess_coach.ui: Next: Play on the board – moves are tracked live
+2026-12-07 05:14:40,249 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:14:40,281 [INFO] chess_coach.ui: Live: no move (no_match_cur=53_best=53)
+2026-12-07 05:14:46,600 [INFO] chess_coach.ui: Applied suggested move: e5
+2026-12-07 05:14:46,602 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:14:46,753 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:46,795 [INFO] chess_coach.ui: Best: Nf3  eval=White +0.35  depth=8  0.04s  mode=BEGINNER
+2026-12-07 05:14:46,799 [INFO] chess_coach.ui: Coach: BEST MOVE: White Knight G1 → F3  (Nf3)
+2026-12-07 05:14:52,985 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:14:54,577 [INFO] chess_coach.capture: Capture region set to (89, 149, 643, 643)
+2026-12-07 05:14:54,579 [INFO] chess_coach.ui: Region applied: 89,149 643×643
+2026-12-07 05:14:54,610 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:14:54,645 [INFO] chess_coach.ui: Live: no move (no_match_cur=51_best=52)
+2026-12-07 05:14:56,873 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:56,904 [INFO] chess_coach.ui: Best: Nf3  eval=White +0.31  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:14:56,910 [INFO] chess_coach.ui: Coach: BEST MOVE: White Knight G1 → F3  (Nf3)
+2026-12-07 05:14:57,801 [INFO] chess_coach.ui: Applied suggested move: Nf3
+2026-12-07 05:14:57,804 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:14:57,957 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:14:57,984 [INFO] chess_coach.ui: Best: Nf6  eval=White +0.31  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:14:57,989 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Knight G8 → F6  (Nf6)
+2026-12-07 05:15:03,690 [INFO] chess_coach.ui: Applied suggested move: Nf6
+2026-12-07 05:15:03,692 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:03,848 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:03,881 [INFO] chess_coach.ui: Best: d4  eval=White +0.34  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:15:03,886 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn D2 → D4  (d4)
+2026-12-07 05:15:04,740 [INFO] chess_coach.overlay: Overlay shown at (89, 149, 643, 643)
+2026-12-07 05:15:04,742 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:15:10,595 [INFO] chess_coach.capture: Capture region set to (89, 149, 643, 643)
+2026-12-07 05:15:10,597 [INFO] chess_coach.ui: Region applied: 89,149 643×643
+2026-12-07 05:15:10,625 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:15:10,656 [INFO] chess_coach.ui: Live: no move (no_match_cur=45_best=46)
+2026-12-07 05:15:12,906 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:12,952 [INFO] chess_coach.ui: Best: d4  eval=White +0.24  depth=8  0.04s  mode=BEGINNER
+2026-12-07 05:15:12,959 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn D2 → D4  (d4)
+2026-12-07 05:15:13,722 [INFO] chess_coach.ui: Applied suggested move: d4
+2026-12-07 05:15:13,726 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:13,876 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:13,905 [INFO] chess_coach.ui: Best: Nxe4  eval=White +0.26  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:13,911 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Knight F6 → E4  (Nxe4)
+2026-12-07 05:15:19,051 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:19,069 [INFO] chess_coach.ui: Best: exd4  eval=White +0.25  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:15:19,075 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Pawn E5 → D4  (exd4)
+2026-12-07 05:15:19,643 [INFO] chess_coach.ui: Applied suggested move: exd4
+2026-12-07 05:15:19,646 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:19,806 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:19,856 [INFO] chess_coach.ui: Best: e5  eval=White +0.25  depth=8  0.05s  mode=BEGINNER
+2026-12-07 05:15:19,861 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E4 → E5  (e5)
+2026-12-07 05:15:22,571 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:22,607 [INFO] chess_coach.ui: Best: e5  eval=White +0.33  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:15:22,612 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E4 → E5  (e5)
+2026-12-07 05:15:23,212 [INFO] chess_coach.ui: Applied suggested move: e5
+2026-12-07 05:15:23,214 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:23,370 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:23,396 [INFO] chess_coach.ui: Best: Ne4  eval=White +0.33  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:23,403 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Knight F6 → E4  (Ne4)
+2026-12-07 05:15:26,043 [INFO] chess_coach.ui: Monitoring already active.
+2026-12-07 05:15:27,148 [INFO] chess_coach.capture: Capture region set to (89, 149, 643, 643)
+2026-12-07 05:15:27,151 [INFO] chess_coach.ui: Region applied: 89,149 643×643
+2026-12-07 05:15:27,195 [INFO] chess_coach.ui: Live tracking (occupancy)…
+2026-12-07 05:15:27,231 [INFO] chess_coach.ui: Live move detected: Bb4+ (score_50_vs_48)
+2026-12-07 05:15:27,234 [INFO] chess_coach.ui: Next: Analyzing new position…
+2026-12-07 05:15:27,386 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:27,413 [INFO] chess_coach.ui: Best: c3  eval=White +3.73  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:27,424 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn C2 → C3  (c3)
+2026-12-07 05:15:28,726 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:15:28,727 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:15:28,980 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:29,003 [INFO] chess_coach.ui: Best: e4  eval=White +0.29  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:29,010 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:15:29,436 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:29,453 [INFO] chess_coach.ui: Best: e4  eval=White +0.26  depth=8  0.01s  mode=BEGINNER
+2026-12-07 05:15:29,459 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:15:30,061 [INFO] chess_coach.ui: Applied suggested move: e4
+2026-12-07 05:15:30,064 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:30,219 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:30,239 [INFO] chess_coach.ui: Best: e5  eval=White +0.26  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:30,245 [INFO] chess_coach.ui: Coach: BEST MOVE: Black Pawn E7 → E5  (e5)
+2026-12-07 05:15:30,815 [INFO] chess_coach.overlay: Overlay shown at (89, 149, 643, 643)
+2026-12-07 05:15:30,818 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:15:31,748 [INFO] chess_coach.ui: Applied suggested move: e5
+2026-12-07 05:15:31,751 [INFO] chess_coach.ui: Next: Analyzing opponent reply…
+2026-12-07 05:15:31,914 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:31,936 [INFO] chess_coach.ui: Best: Nf3  eval=White +0.25  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:31,942 [INFO] chess_coach.ui: Coach: BEST MOVE: White Knight G1 → F3  (Nf3)
+2026-12-07 05:15:32,392 [INFO] chess_coach.overlay: Overlay shown at (89, 149, 643, 643)
+2026-12-07 05:15:32,394 [INFO] chess_coach.ui: Overlay shown.
+2026-12-07 05:15:40,134 [INFO] chess_coach.ui: Synced to standard starting position.
+2026-12-07 05:15:40,136 [INFO] chess_coach.ui: Next: Analyze Now → then Show Overlay (F8)
+2026-12-07 05:15:40,389 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:40,419 [INFO] chess_coach.ui: Best: e4  eval=White +0.26  depth=8  0.03s  mode=BEGINNER
+2026-12-07 05:15:40,426 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:15:40,909 [INFO] chess_coach.ui: Starting Stockfish analysis…
+2026-12-07 05:15:40,932 [INFO] chess_coach.ui: Best: e4  eval=White +0.27  depth=8  0.02s  mode=BEGINNER
+2026-12-07 05:15:40,939 [INFO] chess_coach.ui: Coach: BEST MOVE: White Pawn E2 → E4  (e4)
+2026-12-07 05:15:46,980 [INFO] chess_coach.ui: Shutting down…
+2026-12-07 05:15:47,086 [INFO] chess_coach.capture: CaptureWorker stopped
+2026-12-07 05:15:47,143 [INFO] chess_coach.engine: Stockfish stopped
+2026-12-07 05:15:47,145 [INFO] chess_coach.overlay: Overlay destroyed
+2026-12-07 05:15:47,149 [INFO] chess_coach.capture: ScreenCapture released
